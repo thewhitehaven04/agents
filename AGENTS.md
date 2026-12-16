@@ -27,7 +27,7 @@ nothing else, in Russian:
     Подъём метки в `FloatingInputField` задан от значения формы: iOS Safari не
     пересчитывает `:placeholder-shown` для значения, выставленного из кода.
 
-    https://finlegonew.atlassian.net/browse/TT-3799
+    https://<jira-host>/browse/<TASK-ID>
 
 - Do not fill the repository's `merge_request_templates/*`: no checklist, no
   type/project/shared-libs sections, no verification narrative. Checkbox lists and
