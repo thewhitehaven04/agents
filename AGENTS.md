@@ -35,6 +35,10 @@ nothing else, in Russian:
 - The title keeps the commit convention (`fix [TT-3799]: …`), since it becomes the
   squashed commit subject.
 
+## Tests
+
+When a change you introduced breaks an existing test, call it out loudly and clearly, and tell me what you did to fix it.
+
 ## Code style
 
 Read `~/.agents/docs/code-style.md` before writing or reviewing code. Repository rules override it, and a material conflict is reported rather than silently resolved. TypeScript companion: `~/.agents/docs/code-style-typescript.md`. React companion: `~/.agents/docs/code-style-react.md`.
